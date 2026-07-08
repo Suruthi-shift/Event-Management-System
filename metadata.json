@@ -1,0 +1,6 @@
+{
+  "name": "Smart Event Management System",
+  "description": "A complete full-stack web application to manage events and participants digitally, featuring an interactive live sandbox and a downloadable XAMPP PHP & MySQL production package.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

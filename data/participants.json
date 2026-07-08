@@ -1,0 +1,38 @@
+[
+  {
+    "id": "PR-1001",
+    "name": "Emily Watson",
+    "email": "emily.watson@college.edu",
+    "phone": "9876543210",
+    "college": "National Institute of Technology",
+    "department": "Computer Science",
+    "year": "3rd Year",
+    "gender": "Female",
+    "registeredEvent": "EV-001",
+    "registrationDate": "2026-07-01T10:15:00.000Z"
+  },
+  {
+    "id": "PR-1002",
+    "name": "Alex Mercer",
+    "email": "alex.mercer@univ.edu",
+    "phone": "8765432109",
+    "college": "State Engineering College",
+    "department": "Information Technology",
+    "year": "4th Year",
+    "gender": "Male",
+    "registeredEvent": "EV-001",
+    "registrationDate": "2026-07-02T14:30:00.000Z"
+  },
+  {
+    "id": "PR-1003",
+    "name": "Sophia Martinez",
+    "email": "sophia.m@arts.edu",
+    "phone": "7654321098",
+    "college": "Metropolitan Arts College",
+    "department": "Visual Communication",
+    "year": "2nd Year",
+    "gender": "Female",
+    "registeredEvent": "EV-002",
+    "registrationDate": "2026-07-03T11:45:00.000Z"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "EV-001",
+    "name": "National Level Web-A-Thon 2026",
+    "category": "Technical",
+    "description": "An intense 24-hour hackathon where participants build modern full-stack web applications using cutting-edge technologies. Grand prizes worth $5,000 and internship opportunities are up for grabs.",
+    "venue": "Main Auditorium, Block C",
+    "organizer": "Department of Computer Science",
+    "date": "2026-08-15",
+    "startTime": "09:00",
+    "endTime": "18:00",
+    "maxParticipants": 150,
+    "registrationDeadline": "2026-08-10",
+    "status": "Active",
+    "posterImage": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&q=80&w=1000"
+  },
+  {
+    "id": "EV-002",
+    "name": "Choreo Night & Fusion Dance",
+    "category": "Cultural",
+    "description": "Unleash your inner rhythm at the grandest inter-college choreography competition. Showcase classical, hip-hop, contemporary, or regional fusion dance forms.",
+    "venue": "Open Air Theatre (OAT)",
+    "organizer": "Cultural Club & Arts Guild",
+    "date": "2026-09-05",
+    "startTime": "17:30",
+    "endTime": "22:00",
+    "maxParticipants": 300,
+    "registrationDeadline": "2026-08-30",
+    "status": "Active",
+    "posterImage": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&q=80&w=1000"
+  },
+  {
+    "id": "EV-003",
+    "name": "Artificial Intelligence Boot Camp",
+    "category": "Workshop",
+    "description": "Intensive hands-on workshop covering neural networks, deep learning models, and LLM orchestration. Guided by top researchers and industry pioneers.",
+    "venue": "Seminar Hall - Block A",
+    "organizer": "AI Research Lab",
+    "date": "2026-06-20",
+    "startTime": "10:00",
+    "endTime": "16:00",
+    "maxParticipants": 80,
+    "registrationDeadline": "2026-06-18",
+    "status": "Completed",
+    "posterImage": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&q=80&w=1000"
+  },
+  {
+    "id": "EV-004",
+    "name": "Annual Inter-College Volleyball Cup",
+    "category": "Sports",
+    "description": "Gather your volleyball squad and battle it out in the high-stakes annual varsity cup. Standard tournament rules apply, prizes for top 3 teams.",
+    "venue": "Indoor Sports Court 1",
+    "organizer": "Physical Education Department",
+    "date": "2026-07-28",
+    "startTime": "08:00",
+    "endTime": "17:00",
+    "maxParticipants": 16,
+    "registrationDeadline": "2026-07-25",
+    "status": "Active",
+    "posterImage": "https://images.unsplash.com/photo-1592656094267-764a45160876?auto=format&fit=crop&q=80&w=1000"
+  }
+]
